@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalist To-Do</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tasks</h1>
+        </header>
+        
+        <main>
+            <form id="task-form" class="task-input-container">
+                <input 
+                    type="text" 
+                    id="task-input" 
+                    class="task-input" 
+                    placeholder="Add a new task..."
+                    aria-label="Add a new task"
+                    autocomplete="off"
+                >
+            </form>
+
+            <div id="tasks-container" class="tasks-container" role="list" aria-label="Task list">
+                <!-- Tasks will be dynamically inserted here -->
+            </div>
+
+            <div id="empty-state" class="empty-state" style="display: none;">
+                <p>No tasks yet. Add one above to get started.</p>
+            </div>
+
+            <div id="actions-container" class="actions-container" style="display: none;">
+                <button id="clear-completed" class="clear-completed-btn" aria-label="Clear all completed tasks">
+                    Clear completed
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+</body>
+</html>
+
